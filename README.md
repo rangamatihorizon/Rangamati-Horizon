@@ -1,2 +1,2 @@
-# Rangamati-Horizon
-News Papers
+# Rangamati Horizon
+News Paper
